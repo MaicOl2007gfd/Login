@@ -1,0 +1,90 @@
+:root {
+  --bg: #f6f8fb;
+  --accent: #4b78d0;
+}
+
+.bg-image {
+      background-image: url("https://imgproxy.domestika.org/unsafe/w:1200/rs:fill/plain/src://blog-post-open-graph-covers/000/013/629/13629-original.jpg?1737044306"); 
+      background-size: cover;
+      background-position: center;
+      height: 100vh;
+    }
+
+.bg-image2 {
+      background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0702_9YPSx0N8DvyPQzpTzx-mV0mXo_hO3A&s"); 
+      background-size: cover;
+      background-position: center;
+      height: 100vh;
+    }
+
+body {
+  height: 100%;
+  margin: 0;
+  background: linear-gradient(180deg, var(--bg), #131c38);
+  color: #0f172a;
+} 
+
+.btn-custom {
+  background-color: #5c6d92;  
+  color: black;               
+  border: none;
+  padding: 10px 20px;
+  text-align: center;
+  border-radius: 5px;              
+}
+.btn-custom:hover {
+  background-color: #476297;  
+  color: white;
+}
+
+.btn-block {
+  background-color: #5c6d92;  
+  color: white;               
+  border: none;
+  padding: 10px 20px;
+  text-align: center;
+  border-radius: 5px;              
+}
+.btn-block:hover {
+  background-color: #476297;  
+  color: white;
+}
+
+.link-info {
+  color: #5c6d92;  
+  font-weight: 500; 
+  text-decoration: none;
+}
+.link-info:hover {
+  color: #5c6d92;
+  text-decoration: underline;
+}
+
+ .carousel-item img {
+  height: auto;          
+  width: 50vh;            
+  object-fit: cover;      
+  object-position: center;
+}
+
+.titulo-principal {
+  color: white;
+  margin: 5%;
+}
+.descripcion {
+  width: 60%;
+  color: white;
+}
+
+.contenedor {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.imagen {
+  width: 35%;
+  border-radius: 10px;
+  object-fit: cover;
+}
